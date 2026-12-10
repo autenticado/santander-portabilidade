@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redução de Taxas | SANTANDER Consignados</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap');
+        body { font-family: 'Open Sans', sans-serif; background-color: #FFFFFF; color: #333333; }
+        .santander-red { background-color: #EC0000; }
+        .text-santander-red { color: #EC0000; }
+        .bg-light-gray { background-color: #F4F4F4; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="border-b border-gray-200 py-4 px-6 md:px-12 flex justify-between items-center bg-white sticky top-0 z-50">
+        <div class="flex items-center">
+            <img src="./imagem.jpg" alt="Logotipo" class="h-10 w-auto max-w-[220px] object-contain">
+        </div>
+        <div class="hidden md:flex items-center gap-6 text-sm font-semibold text-gray-500 mr-4">
+            <a href="#sobre" class="hover:text-santander-red transition-colors">Sobre</a>
+            <a href="#servicos" class="hover:text-santander-red transition-colors">Serviços</a>
+            <a href="#contato" class="hover:text-santander-red transition-colors">Contato</a>
+        </div>
+        <div class="hidden md:flex items-center gap-2 text-sm font-semibold text-gray-500">
+            <i data-lucide="lock" class="w-4 h-4"></i> Ambiente Seguro
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="bg-light-gray py-12 px-6 md:px-12 border-b border-gray-200">
+        <div class="max-w-6xl mx-auto">
+            <h1 class="text-3xl md:text4xl font-bold text-gray-800 mb-4">Redução de Taxas de Consignado</h1>
+            <p class="text-lg text-gray-600 max-w-3xl">
+                O santander está com uma campanha especial para redução de prazos e taxas de contratos de empréstimo consignado. Descubra como pagar menos juros no seu contrato atual.
+            </p>
+        </div>
+    </section>
+
+    <!-- Passo a Passo -->
+    <section class="py-16 px-6 md:px-12">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-2xl font-bold text-gray-800 mb-8 flex items-center gap-3">
+                <i data-lucide="trending-down" class="text-santander-red"></i>
+                Veja como solicitar a análise de redução da sua taxa
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div class="bg-white border border-gray-200 p-6 rounded-xl shadow-sm flex flex-col items-center text-center">
+                    <div class="w-10 h-10 santander-red text-white rounded-full flex items-center justify-center font-bold mb-4">1</div>
+                    <p class="text-sm font-semibold text-gray-700">Acesse a Área do Cliente ou fale conosco.</p>
+                </div>
+                <div class="bg-white border border-gray-200 p-6 rounded-xl shadow-sm flex flex-col items-center text-center">
+                    <div class="w-10 h-10 santander-red text-white rounded-full flex items-center justify-center font-bold mb-4">2</div>
+                    <p class="text-sm font-semibold text-gray-700">Informe os dados do seu contrato atual.</p>
+                </div>
+                <div class="bg-white border border-gray-200 p-6 rounded-xl shadow-sm flex flex-col items-center text-center">
+                    <div class="w-10 h-10 santander-red text-white rounded-full flex items-center justify-center font-bold mb-4">3</div>
+                    <p class="text-sm font-semibold text-gray-700">Aguarde a análise da nossa equipe técnica.</p>
+                </div>
+                <div class="bg-white border border-gray-200 p-6 rounded-xl shadow-sm flex flex-col items-center text-center">
+                    <div class="w-10 h-10 santander-red text-white rounded-full flex items-center justify-center font-bold mb-4">4</div>
+                    <p class="text-sm font-semibold text-gray-700">Assine o novo contrato com a taxa reduzida.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp -->
+    <section id="contato" class="py-16 px-6 md:px-12 bg-light-gray">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6">Reduza sua taxa agora mesmo via WhatsApp</h2>
+                <p class="text-gray-600 mb-8 text-lg">
+                    Olá, tudo bem? O santander está com campanha para redução de prazos e taxa de contrato de empréstimo consignado. Caso tenha interesse em saber mais como reduzir a taxa atual dos seus contratos, clique no botão abaixo.
+                </p>
+                <a href="https://api.whatsapp.com/send?phone=5511968213396&text=Olá, estou interessado na campanha de redução de taxas do consignado." 
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 santander-red text-white px-8 py-4 rounded-full font-bold hover:bg-red-700 transition-colors shadow-lg">
+                    <i data-lucide="message-circle"></i> Quero reduzir minha taxa
+                </a>
+                <p class="mt-4 text-sm text-gray-500 italic">Praticidade e segurança de onde estiver.</p>
+            </div>
+            <div class="relative">
+                <div class="bg-white p-4 rounded-2xl shadow-2xl border border-gray-200">
+                    <img src="https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:b06b37f8-b4e2-4747-9555-6b836975ccc0/as/UUID.webp?width=1440" alt="WhatsApp santander" class="rounded-lg w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portabilidade -->
+    <section id="servicos" class="py-16 px-6 md:px-12">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold text-gray-800mb-6">O que é a Portabilidade de Crédito?</h2>
+            <p class="text-gray-600 mb-10 text-lg">
+                A portabilidade permite que você transfira seu empréstimo de outro banco para o santander, buscando taxas menores e melhores condições de prazo.
+            </p>
+            <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm text-left max-w-2xl mx-auto">
+                <h3 class="font-bold text-xl mb-6 text-gray-800">Como funciona o processo:</h3>
+                <ul class="space-y-4">
+                    <li class="flex gap-4 items-start p-2 rounded-lg"><span class="font-bold text-santander-red">1.</span><span class="text-gray-700">Solicitação de saldo devedor no banco atual.</span></li>
+                    <li class="flex gap-4 items-start p-2 rounded-lg"><span class="font-bold text-santander-red">2.</span><span class="text-gray-700">Análise de crédito e definição da nova taxa reduzida.</span></li>
+                    <li class="flex gap-4 items-start p-2 rounded-lg"><span class="font-bold text-santander-red">3.</span><span class="text-gray-700">Transferência do saldo para o santander.</span></li>
+                    <li class="flex gap-4 items-start p-2 rounded-lg"><span class="font-bold text-santander-red">4.</span><span class="text-gray-700">Início do pagamento com a nova parcela menor.</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vantagens e Economia -->
+    <section class="py-16 px-6 md:px-12 bg-white">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-4">Vantagens da Redução de Taxas</h2>
+            <p class="text-gray-600 mb-8 text-lg max-w-3xl mx-auto">
+                Ao migrar seu contrato para as novas condições do santander, você garante mais fôlego financeiro mensal.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+                <div class="bg-gray-50 border border-gray-200 p-8 rounded-2xl text-center flex flex-col items-center">
+                    <div class="w-16 h-16 bg-white shadow-md border border-gray-100 rounded-full flex items-center justify-center mb-4 text-red-600">
+                        <i data-lucide="banknote" class="w-8 h-8"></i>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">Redução imediata do valor da parcela mensal, aumentando sua renda disponível no orçamento.</p>
+                </div>
+                <div class="bg-gray-50 border border-gray-200 p-8 rounded-2xl text-center flex flex-col items-center">
+                    <div class="w-16 h-16 bg-white shadow-md border border-gray-100 rounded-full flex items-center justify-center mb-4 text-red-600">
+                        <i data-lucide="calendar-clock" class="w-8 h-8"></i>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">Possibilidade de reduzir o prazo total do contrato ou manter o prazo com juros menores.</p>
+                </div>
+            </div>
+
+            <h2 class="text-3xl font-bold text-gray-800 mb-4">Exemplo de Economia Estimada</h2>
+            <p class="text-gray-600 mb-10 text-lg max-w-3xl mx-auto">
+                Veja como a redução de taxa impacta o valor final do seu empréstimo. <br>
+                <span class="text-sm italic">*Valores simulados para fins ilustrativos</span>
+            </p>
+
+            <!-- CARD CENTRALIZADO CONFORME PRINT -->
+            <div class="flex justify-center">
+                <div class="bg-white border border-gray-200 rounded-3xl p-6 shadow-lg max-w-sm w-full text-center space-y-6">
+                    <div class="border-b border-gray-100 pb-4">
+                        <p class="text-xs text-gray-400 uppercase font-semibold">Prazo</p>
+                        <p class="text-xl font-bold text-gray-800">Taxa Atual</p>
+                    </div>
+                    <div class="border-b border-gray-100 pb-4">
+                        <p class="text-xs text-gray-400 uppercase font-semibold">Parcela de</p>
+                        <p class="text-2xl font-extrabold text-gray-800">1.8% a.m.</p>
+                    </div>
+                    <div class="border-b border-gray-100 pb-4">
+                        <p class="text-xs text-gray-400 uppercase font-semibold">Cashback</p>
+                        <p class="text-xl font-bold text-gray-800">Nova Taxa</p>
+                        <p class="text-xs text-gray-500">Taxa reduzida</p>
+                    </div>
+                    <div>
+                        <p class="text-xs text-gray-400 uppercase font-semibold">Vai receber</p>
+                        <p class="text-2xl font-extrabold text-santander-red">1.2% a.m.</p>
+                        <p class="text-xs text-gray-500">Economia mensal</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DDA -->
+    <section class="py-16 px-6 md:px-12">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1">
+                <img src="https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:42eab6c6-74a9-4f3a-9cc2-1704f8136454/as/UUID.webp?width=1440" alt="DDA santander" class="rounded-2xl shadow-lg">
+            </div>
+            <div class="order-1 md:order-2">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Simplifique sua vida financeira com o DDA</h2>
+                <ul class="space-y-4">
+                    <li class="flex gap-3 items-center text-gray-600"><i data-lucide="check-circle-2" class="text-green-500 w-5 h-5"></i>Consulte todos os boletos em seu nome no app do banco.</li>
+                    <li class="flex gap-3 items-center text-gray-600"><i data-lucide="check-circle-2" class="text-green-500 w-5 h-5"></i>Organize suas contas mensais em um lugar só.</li>
+                    <li class="flex gap-3 items-center text-gray-600"><i data-lucide="check-circle-2" class="text-green-500 w-5 h-5"></i>Não esqueça dos pagamentos que precisa fazer.</li>
+                    <li class="flex gap-3 items-center text-gray-600"><i data-lucide="check-circle-2" class="text-green-500 w-5 h-5"></i>Aceite todos os pagamentos, sem sustos.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="sobre" class="py-16 px-6 md:px-12 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Dúvidas Frequentes</h2>
+            <div class="space-y-4">
+                <div class="border border-gray-200 rounded-xl p-4">
+                    <p class="font-bold text-gray-800 mb-2">O que é a redução de taxa de consignado?</p>
+                    <p class="text-gray-600 text-sm">É a revisão do contrato de empréstimo para aplicar juros menores, seja por portabilidade ou renegociação interna.</p>
+                </div>
+                <div class="border border-gray-200 rounded-xl p-4">
+                    <p class="font-bold text-gray-800 mb-2">Como solicitar a análise?</p>
+                    <p class="text-gray-600 text-sm">Você pode solicitar via WhatsApp oficial ou através da Área do Cliente, enviando os dados do seu contrato atual.</p>
+                </div>
+                <div class="border border-gray-200 rounded-xl p-4">
+                    <p class="font-bold text-gray-800 mb-2">Preciso pagar algo para fazer a portabilidade?</p>
+                    <p class="text-gray-600 text-sm">Não, o processo de portabilidade de crédito é gratuito e regulamentado pelo Banco Central.</p>
+                </div>
+                <div class="border border-gray-200 rounded-xl p-4">
+                    <p class="font-bold text-gray-800 mb-2">Quanto tempo demora a redução?</p>
+                    <p class="text-gray-600 text-sm">O prazo varia conforme a agilidade do banco original em fornecer o saldo devedor, mas a análise do santander é rápida.</p>
+                </div>
+                <div class="border border-gray-200 rounded-xl p-4">
+                    <p class="font-bold text-gray-800 mb-2">Posso reduzir a taxa de qualquer banco?</p>
+                    <p class="text-gray-600 text-sm">Sim, desde que o contrato seja de empréstimo consignado e atenda aos critérios de elegibilidade do santander.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://api.whatsapp.com/send?phone=5511968213396&text=Olá, estou interessado na campanha de redução de taxas do consignado." 
+       target="_blank" rel="noopener noreferrer"
+       class="fixed bottom-6 right-6 w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:bg-[#128C7E] transition-all hover:scale-110 z-50">
+        <i data-lucide="message-circle" class="w-8 h-8"></i>
+    </a>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
